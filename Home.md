@@ -12,3 +12,5 @@ Kapitola 23 Resources:<br>
  formatovanie retazca<br>
  nacitanie zoznamu z xml<br>
  nacitanie zoznamu zo suboru<br>
+Kapitola 24 Styly
+ zmena stylov cez styles.xml
